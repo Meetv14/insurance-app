@@ -1,0 +1,16 @@
+{
+  "name": "insurance-brokerage-management",
+  "version": "1.0.0",
+  "description": "Admin-only Insurance Brokerage Management System with MySQL",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "setup": "node database.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "mysql2": "^3.22.0"
+  }
+}
